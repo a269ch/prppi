@@ -1,22 +1,16 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
-
 """Module of general"""
 
 import json
 import os
-import click
-import time
 import warnings
 from optparse import OptionParser
 
 from Bio.PDB import PDBExceptions, PDBParser
 from Bio.PDB.Model import Model
 from numpy import float32
-
-__author__ = 'Aleksei Che'
-__version__ = '0.1.0'
 
 from .settings import PATH_TO_RESULT, standard_aa_names
 
@@ -135,9 +129,6 @@ def run(pdb, side_1, side_2, cutoff, groups, out_file='out'):
     """
     parser = PDBParser()
     structure = parser.get_structure('X', pdb)
-    # model: Model = structure[0]
-    # print(model['A'].get_unpacked_list()[0])
-    time.sleep(10)
     result = sc_distance_cutoff(structure[0], side_1, side_2, cutoff, groups)
     path = f"{PATH_TO_RESULT}"
     try:

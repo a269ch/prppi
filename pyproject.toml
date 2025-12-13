@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "prppi"
+version = "0.1.0"
+description = "Program for protein redesign to increase affinity of protein protein interaction."
+authors = ["a269ch <alex.chekodanov@gmail.com>"]
+repository = "https://github.com/a269ch/prppi"
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pyyaml = "^6.0.3"
+numpy = "^2.3.5"
+click = "^8.3.1"
+biopython = "^1.86"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+
+[tool.poetry.scripts]
+prppi = "prppi.main:cli"

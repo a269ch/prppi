@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-import os
+
 from os import path
 path.abspath(__file__)
 from yaml import load
@@ -37,10 +37,3 @@ SIDE_2 = SIDES.get('SIDE_2')
 
 RESIDUES_SIDE1: dict = config.get('RESIDUES_SIDE1')
 RESIDUES_SIDE2: dict = config.get('RESIDUES_SIDE2')
-
-OSPREY: dict = config.get('OSPREY')
-CPU = OSPREY.get('CPU')
-GPU = OSPREY.get('GPU')
-RAM = OSPREY.get('RAM')
-EPSILON = OSPREY.get('EPSILON')
-MUTATIONS = OSPREY.get('MUTATIONS')
